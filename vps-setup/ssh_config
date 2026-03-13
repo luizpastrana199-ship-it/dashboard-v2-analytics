@@ -1,0 +1,27 @@
+# SSH Configuration for Dashboard V2 VPS
+# Add this to ~/.ssh/config or use directly with ssh -F
+
+Host dashboard-v2
+    HostName [VPS_IP]
+    User root
+    IdentityFile ~/.ssh/id_rsa
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+    ConnectTimeout 30
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+# Alternative aliases for convenience
+Host dashv2
+    HostName [VPS_IP]
+    User root
+    IdentityFile ~/.ssh/id_rsa
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+
+Host dashboard-v2-user
+    HostName [VPS_IP]
+    User salesops
+    IdentityFile ~/.ssh/id_rsa
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
